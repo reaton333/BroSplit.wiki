@@ -1,0 +1,1 @@
+We will use google's style guide for all code committed. Any exceptions will be placed here, after once being discussed.
